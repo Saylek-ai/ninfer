@@ -4,8 +4,8 @@
 
 > [!NOTE]
 > **Saylek fork of [Neroued/ninfer](https://github.com/Neroued/ninfer)**, maintained by [Saylek](https://saylek.com).
-> The `saylek` branch is upstream `master` plus the fixes below; `master` mirrors upstream unchanged.
-> Each fix is offered upstream and dropped here once upstream has it.
+> The `saylek` branch is upstream at `81c8ce09` plus the fixes below; `master` mirrors upstream unchanged.
+> Fixes offered upstream are dropped here once upstream has them.
 >
 > | Fix | Upstream issue | Branch |
 > |---|---|---|
@@ -52,7 +52,7 @@ The build rejects CUDA architectures other than `sm_120a`.
 Build the product binaries:
 
 ```bash
-git clone https://github.com/Neroued/ninfer.git
+git clone --branch saylek https://github.com/Saylek-ai/ninfer.git
 cd ninfer
 
 cmake -S . -B build -G Ninja -DCMAKE_BUILD_TYPE=Release
